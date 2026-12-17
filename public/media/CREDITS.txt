@@ -1,0 +1,6 @@
+Aset di folder ini
+
+fog.mp4       Kabut panggung. Dibuat dengan Google Flow (model Omni 1.2 Flash), dipotong jadi loop 6,5 detik.
+              Pemakaian hasil generate tunduk pada ketentuan Google Flow / Google AI.
+workflow.glb  Model 3D kartu workflow di bab Tech. Dibuat dengan Sculta.
+photo.png     (belum ada) Taruh foto kamu sendiri di sini. Lihat README.md.

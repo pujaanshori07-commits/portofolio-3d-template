@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- GANTI: nama dan peran kamu -->
+  <title>Your Name · Your role</title>
+  <meta name="description" content="One sentence about what you do and who you do it for." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#161513" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Your Name · Your role" />
+  <meta property="og:description" content="One sentence about what you do and who you do it for." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <video id="bg-video" class="bg-video" muted playsinline loop autoplay preload="none" aria-hidden="true"></video>
+  <div id="scene" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="top">
+    <nav aria-label="Sections">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="links" id="nav-links"><a href="#events">Events</a><a href="#content">Content</a><a href="#tech">Tech</a><a href="#about">About</a></div>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- GANTI semua teks di bawah ini dengan punyamu. Struktur dan class jangan diubah. -->
+    <section id="hero" class="chapter" data-chapter="0">
+      <div class="panel">
+        <span class="cue"><b>Cue 00</b> · House lights down</span>
+        <h1 class="mega">Your <span class="surname">Name Here</span></h1>
+        <p class="lede">Your role in one line. What you make, for whom, from the first idea to the day it goes live</p>
+        <div class="cta"><a class="btn solid" href="#contact">Work with me</a><a class="btn ghost" href="#events">See the work</a></div>
+      </div>
+    </section>
+
+    <section id="events" class="chapter right" data-chapter="1">
+      <div class="panel">
+        <span class="cue"><b>Cue 01</b> · Events</span>
+        <h2>A headline with a real number, like <span class="fig">1,000</span> guests</h2>
+        <div class="job"><h3>Company or project</h3><p class="meta">Your role · 2024 – now</p>
+          <p>What you did there in one or two sentences, with the result it led to.</p></div>
+        <div class="job"><h3>Another company</h3><p class="meta">Your role · 2022 – 2024</p>
+          <p>What you did there in one or two sentences, with the result it led to.</p></div>
+      </div>
+    </section>
+
+    <section id="content" class="chapter" data-chapter="2">
+      <div class="panel">
+        <span class="cue"><b>Cue 02</b> · Content</span>
+        <h2>A result you are proud of, like <span class="fig">+50%</span> reach</h2>
+        <div class="job"><h3>Company or project</h3><p class="meta">Your role · 2024 – now</p>
+          <p>What you did there in one or two sentences, with the result it led to.</p></div>
+        <div class="job"><h3>Another company</h3><p class="meta">Your role · 2023 – 2024</p>
+          <p>What you did there in one or two sentences.</p></div>
+      </div>
+    </section>
+
+    <section id="tech" class="chapter right" data-chapter="3">
+      <div class="panel">
+        <span class="cue"><b>Cue 03</b> · Tech</span>
+        <h2>Things you built</h2>
+        <div class="job"><h3>Product one</h3><p class="meta">Your role · 2025</p>
+          <p>What it does and who uses it, in one or two sentences.</p></div>
+        <div class="job"><h3>Product two</h3><p class="meta">Your role · 2024</p>
+          <p>What it does and who uses it, in one or two sentences.</p></div>
+      </div>
+    </section>
+
+    <section id="about" class="chapter" data-chapter="4">
+      <div class="panel about">
+        <span class="cue"><b>Cue 04</b> · About</span>
+        <div class="about-grid">
+          <figure class="photo" id="photo-slot" aria-label="Portrait"><span aria-hidden="true">YN</span></figure>
+          <div>
+            <h2>A short line about who you are</h2>
+            <p>Your study, your city and the experience that shaped how you work.</p>
+            <p>One more line: talks, awards, teams you led or side projects.</p>
+          </div>
+        </div>
+        <ul class="tags" aria-label="Skills">
+          <li>Skill one</li><li>Skill two</li><li>Skill three</li><li>Skill four</li><li>Tool one</li><li>Tool two</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="chapter" data-chapter="5">
+      <div class="panel">
+        <span class="cue"><b>Cue 05</b> · Go</span>
+        <h2>A launch, an event or a project to build</h2>
+        <p class="lede">Your city. The kind of work or roles you are open to</p>
+        <div class="cta">
+          <!-- GANTI: email kamu dan nomor WhatsApp (format 62xxxxxxxxxx, tanpa + dan spasi) -->
+          <a class="btn solid" href="mailto:you@example.com">you@example.com</a>
+          <a class="btn ghost" href="https://wa.me/620000000000" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <span>© 2026 Your Name</span>
+    <a href="#hero">Back to top</a>
+  </footer>
+
+  <script type="module" src="/src/app.jsx"></script>
+  <script type="module" src="/src/glass.js"></script>
+</body>
+</html>
